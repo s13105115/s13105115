@@ -8,3 +8,15 @@ I'm based in Taiwan and run CrispFold. I rewrite homepages, pricing pages, and b
 - [IndieTrim](https://s13105115.github.io/saas-landing-samples/indietrim.html): self-initiated rewrite for an Amazon KDP publishing tool
 
 [Hire me on Upwork](https://www.upwork.com/freelancers/~01f060d2dfe29bc59f) | [Free landing page checklist on Gumroad](https://crispfold.gumroad.com/)
+
+### Tools
+
+- **[ListTidy](https://github.com/s13105115/listtidy)** - Local Python CLI (zero dependencies, MIT) to clean messy CSV contact lists, detect encodings, remove duplicates, and validate emails. ([Pro Excel + HTML report edition](https://crispfold.gumroad.com/l/listtidy-pro))
+
+
+
+
+
+
+
+
